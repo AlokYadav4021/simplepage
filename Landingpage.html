@@ -17,6 +17,150 @@
         padding: 0;
         box-sizing: border-box;
       }
+
+      .main {
+        height: 100vh;
+        width: 100%;
+        box-sizing: border-box;
+        background-color: rgba(223, 245, 252, 0.445);
+      }
+
+      .nav {
+        height: 15vh;
+        width: 100%;
+        background-color: black;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+      }
+
+      .nav .left {
+        width: 30%;
+      }
+
+      .nav ul {
+        /* height: 15%;
+        width: 35%; */
+        display: flex;
+        color: white;
+        justify-content: space-around;
+      }
+
+      .nav ul li {
+        list-style: none;
+      }
+
+      .nav ul li a{
+        text-decoration: none;
+        color: white;
+      }
+
+      .cont {
+        height: 80vh;
+        width: 100%;
+        display: flex;
+      }
+
+      .aside {
+        width: 20vw;
+        height: 80vh;
+        background-color: rgba(252, 194, 7, 0.993);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .aside a{
+        height: 4vh;
+        width: 100%;
+        margin: 1vh 0 1vh 0;
+        text-decoration: none;
+        border-bottom   : 1px solid black;
+        color: black;
+      }
+
+      .Mcont{
+        height: 80vh;
+        width: 70vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+
+      }
+      .cards {
+        width: 80vw;
+        /* height: 80vh; */
+        display: flex;
+        justify-content: space-evenly;
+      }
+
+      .card1 {
+        width: 24vw;
+        height: 60vh;
+        /* background-color: cornflowerblue; */
+         display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        /* align-items: center; */
+        box-shadow: rgba(8, 8, 8, 0.2) 0px 8px 24px;
+      }
+      .card1 img {  
+        height: 20vh;
+        width: 15vw;
+      }
+      .card2 {
+        width: 24vw;
+        height: 60vh;
+        /* background-color: cornflowerblue; */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        /* align-items: center; */
+        box-shadow: rgba(8, 8, 8, 0.2) 0px 8px 24px;
+      }
+
+      .card2 img {
+        height: 20vh;
+        width: 15vw;
+      }
+
+      .card3 {
+        width: 24vw;
+        height: 60vh;
+        /* background-color: cornflowerblue; */
+         display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        /* align-items: center; */
+        box-shadow: rgba(8, 8, 8, 0.2) 0px 8px 24px;
+      }
+
+      .card3 img {
+        height: 20vh;
+        width: 15vw;
+      }
+
+      .button{
+        height: 5vh;
+        width: 6vw;
+        background-color: black;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 0 2vw;
+      }
+
+      .foot{
+        height: 5vh;
+        width: 100%;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+      }
     </style>
   </head>
   <body>
@@ -31,7 +175,7 @@
           </ul>
         </div>
         <h1>Web Design</h1>
-        <div class="left">
+        <div class="right">
           <i class="fa-brands fa-facebook"></i>
           <i class="fa-brands fa-facebook"></i>
           <i class="fa-brands fa-facebook"></i>
@@ -45,7 +189,7 @@
           <a href="">React</a>
           <a href="">Php</a>
         </div>
-        <div class="cont">
+        <div class="Mcont">
           <h1>Welcome to our Webpage</h1>
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus
@@ -54,41 +198,45 @@
             voluptas sed quod numquam.
           </p>
           <h1>Our Services</h1>
-
-          <div class="card1">
-            <img src="./Sunset.jpg" alt="Sunset" />
-            <h3>Web Design</h3>
-            <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-              Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
-            </p>
-            <div class="button">
-              <h5>Read More</h5>
+          <div class="cards">
+            <div class="card1">
+              <img src="./Sunset.jpg" alt="Sunset" />
+              <h3>Web Design</h3>
+              <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
+              </p>
+              <div class="button">
+                <h5>Read More</h5>
+              </div>
             </div>
-          </div>
-          <div class="card2">
-            <img src="./Sunset.jpg" alt="Sunset" />
-            <h3>Web Design</h3>
-            <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-              Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
-            </p>
-            <div class="button">
-              <h5>Read More</h5>
+            <div class="card2">
+              <img src="./Sunset.jpg" alt="Sunset" />
+              <h3>Web Design</h3>
+              <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
+              </p>
+              <div class="button">
+                <h5>Read More</h5>
+              </div>
             </div>
-          </div>
-          <div class="card3">
-            <img src="./Sunset.jpg" alt="Sunset" />
-            <h3>Web Design</h3>
-            <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-              Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
-            </p>
-            <div class="button">
-              <h5>Read More</h5>
+            <div class="card3">
+              <img src="./Sunset.jpg" alt="Sunset" />
+              <h3>Web Design</h3>
+              <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Voluptates, sequi veniam tenetur facilis reprehenderit dolorum.
+              </p>
+              <div class="button">
+                <h5>Read More</h5>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+      <div class="foot">
+        <p>© 2026 Web Design. All Rights Reserved.</p>
       </div>
     </div>
   </body>
